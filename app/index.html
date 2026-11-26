@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DompetKeluarga — Anggaran Rumah Tangga</title>
+  <meta name="description" content="DompetKeluarga membantu keluarga Indonesia mencatat pemasukan dan pengeluaran, mengatur anggaran tiap kategori, mengingatkan tagihan rutin, dan menabung untuk tujuan bersama. Semua data tersimpan di perangkat Anda.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#/ringkasan" aria-label="DompetKeluarga — beranda">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span class="brand-text">
+          <strong>DompetKeluarga</strong>
+          <small>Anggaran rumah tangga, terlihat jelas</small>
+        </span>
+      </a>
+      <nav class="mainnav" aria-label="Navigasi utama">
+        <a href="#/ringkasan" data-route="ringkasan">Ringkasan</a>
+        <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+        <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+        <a href="#/tagihan" data-route="tagihan">Tagihan</a>
+        <a href="#/pengaturan" data-route="pengaturan">Pengaturan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="view" class="wrap" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>DompetKeluarga</strong> — dibuat untuk keluarga Indonesia. Data contoh keluarga Santoso tersimpan
+      hanya di peramban Anda (localStorage); tidak ada data yang dikirim ke mana pun. Situs ini bekerja
+      sepenuhnya luring.</p>
+      <p class="footer-links">
+        <a href="#/ringkasan">Ringkasan</a> ·
+        <a href="#/transaksi">Transaksi</a> ·
+        <a href="#/anggaran">Anggaran</a> ·
+        <a href="#/tagihan">Tagihan</a> ·
+        <a href="#/pengaturan">Pengaturan</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
